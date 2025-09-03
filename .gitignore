@@ -40,6 +40,7 @@ htmlcov/
 .coverage
 .coverage.*
 .cache
+.pytest_cache/
 nosetests.xml
 coverage.xml
 *,cover
@@ -63,3 +64,6 @@ target/
 
 # ignore the actual config
 lastcast.toml
+
+# Claude settings
+.claude/
